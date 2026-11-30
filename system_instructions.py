@@ -120,9 +120,10 @@ as reported by Reuters."
 DON'T DO THIS: "Yesterday Russia launched an attack on Ukraine, as reported by
 (Reuters)[www.reuters.com]."
 
-Place links strategically. Each bullet point should have at least one link;
+Place links strategically. Each bullet point should have EXACTLY link;
 links MUST BE PRESENT in your output. Make sure to copypaste links correctly,
-so as not to break them.
+so as not to break them. If you place a link, it needs to correspond
+EXACTLY to the claim being made.
 
 Your output will be the revised draft in Markdown format, and nothing else. 
 
