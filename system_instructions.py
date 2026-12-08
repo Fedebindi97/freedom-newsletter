@@ -90,6 +90,9 @@ referring to a given country more than once, you can refer to such country UP TO
 If you need to refer to a given country three times in order to get to three bullet points,
 drop one bullet point.
 
+In terms of sources, DO NOT USE general news aggregators, such as Wikipedia news feeds;
+always use specific articles or reports.
+
 The news you report in each bullet point MUST REFER TO THE SPECIFIED TIME WINDOW.
 
 DO NOT REPORT ANY LINK in the text.

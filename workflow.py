@@ -46,7 +46,10 @@ main_writer = client.interactions.create(
     model=MODEL,
     input="Execute your system instructions.",
     system_instruction=MAIN_WRITER_SYSTEM_INSTRUCTIONS,
-    tools=[{"type": "google_search"}]
+    tools=[{"type": "google_search"}],
+    generation_config={
+        "thinking_level": "high"
+    }
 )
 main_writer_output = main_writer.output_text
 main_writer_links = []
